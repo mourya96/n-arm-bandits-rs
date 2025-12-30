@@ -1,0 +1,12 @@
+[package]
+name = "n-arm-bandits"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ndarray = "0.17.1"
+ndarray-stats = "0.7.0"
+plotly = { version = "0.13.5", features = ["static_export_default"] }
+polars = { version = "0.52.0", features = ["ndarray"] }
+rand = "0.9.2"
+rand_distr = "0.5.1"
